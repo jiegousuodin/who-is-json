@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+play_record.json
+selftest-report.json
+*.jsonl
+*.pkl
+.DS_Store
